@@ -1,52 +1,80 @@
-# Aluminium Costing — Netlify deploy package
+# Ultrasound Online Review & Reporting — v0.2.0
 
-This is a responsive React/Vite application starter built from the supplied `2026.1.4.xlsx` workbook.
+React + Vite application connected to Supabase for the first functional case-submission workflow.
 
-## Included now
-- Responsive admin workspace and design selector.
-- All 10 non-empty design/calculation sheets listed from the workbook.
-- 257 distinct aluminium section codes and their five colour-rate columns imported from the workbook `DATA` sheet.
-- Rate search and editable rates (browser-local in preview mode).
-- Section-based costing calculator with colour-wise rate lookup, line lengths, piece quantity, aluminium discount, glass, making, hardware and fixing.
-- Saved calculation snapshots in browser local storage.
-- Optional Supabase email/password authentication and costing-record insert.
-- Supabase SQL starter schema and Netlify configuration.
+## What's implemented in v0.2.0
 
-## Important calculation limitation — read before using for live costing
-This package is a deployable first application build, not yet a verified one-to-one replacement for the Excel workbook. The Excel contains design-specific formulas, linked sheets (`Sheet1` references `BOX`, `Sheet2` references `COLLER`), section-length logic, special kick-plate calculations and different input locations per design. Those formulas have **not** all been translated and validated in this first package. The current calculator is a generic section-rate estimator; do not use its totals as final customer/job costing until each design's formula mapping has been completed and compared against Excel.
+- Supabase database read/write for ultrasound cases.
+- Actual upload of report/document files and multiple ultrasound images to a private Supabase Storage bucket.
+- Separate upload-from-device and direct camera-capture controls for both attachment groups.
+- File list with remove-before-submit controls and 50 MB per-file validation.
+- Persistent case list loaded from Supabase after refresh/reopening.
+- Case details view with signed links to private stored files.
+- Sonologist review queue with Approve and Request Changes actions.
+- Admin All Cases list.
 
-The workbook DATA sheet contains the imported rate master. Rate values are included as a JSON seed file; the original workbook itself is not modified.
+## Critical test-mode security warning
 
-## Run locally
-1. Install Node.js LTS.
-2. Extract this ZIP.
-3. Open the extracted folder in terminal.
-4. Run `npm install`.
-5. Run `npm run dev`.
-6. Open the local URL printed by Vite.
+This release intentionally uses temporary anonymous Supabase policies so the workflow can be exercised before login/password and role management are built. Anyone who can access the public website can read, add, update and delete records/files while these policies remain enabled.
 
-## Deploy to GitHub + Netlify
-1. Create a new GitHub repository, e.g. `aluminium-costing`.
-2. Upload/extract all files and folders from this ZIP into the repository root. `package.json`, `index.html`, `src/`, `public/`, `netlify.toml` must be at repository root.
-3. In Netlify choose **Add new site → Import an existing project** and connect the GitHub repository.
-4. Build command: `npm run build`
-5. Publish directory: `dist`
-6. Deploy. The included `netlify.toml` already contains these settings.
+**Use dummy/test patient names, fake lab numbers and non-clinical sample files only. Never upload real patient records, reports, images or identifiable information.** These policies must be replaced by authenticated role-based Row Level Security and private storage policies before any real clinical use.
 
-## Supabase setup
-1. Create a Supabase project.
-2. In Supabase SQL Editor, run `supabase/schema.sql`.
-3. In Supabase Authentication settings, disable public signups. Create your admin user yourself from the Supabase dashboard.
-4. In Netlify: Site configuration → Environment variables, add:
-   - `VITE_SUPABASE_URL` = Project URL
-   - `VITE_SUPABASE_ANON_KEY` = Supabase anon/publishable key
-5. Trigger a fresh Netlify deploy so Vite can read the environment variables at build time.
-6. Use the admin email/password to sign in.
+## Supabase setup (required before the new app version works)
 
-Only the anon/publishable key belongs in frontend environment variables. **Never put the Supabase service_role/secret key in this application or GitHub.**
+1. Open Supabase Dashboard → SQL Editor → New query.
+2. Open `supabase/schema.sql` from this project and copy the complete SQL.
+3. Paste it into SQL Editor and click Run.
+4. Confirm the `ultrasound_cases` table exists under Table Editor.
+5. Confirm the private Storage bucket `ultrasound-files` exists under Storage.
+6. Keep the existing Netlify environment variables:
+   - `VITE_SUPABASE_URL`
+   - `VITE_SUPABASE_ANON_KEY` (Supabase Publishable key)
+7. Redeploy the new GitHub commit in Netlify. Vite environment variables are read at build time.
 
-## Preview mode
-If Supabase environment variables are absent, the app offers a local preview mode so you can inspect the interface. Preview data is stored only in that browser's local storage and is not shared or backed up. This is not secure production admin authentication.
+If Supabase reports a SQL error, stop and resolve it before uploading files. Do not create broad policies manually in addition to this script.
 
-## Next development milestone
-Complete a formula-by-formula mapping for each design sheet from `2026.1.4.xlsx`, including exact section quantity/length rules, cross-sheet dependencies, discount logic, glass/making/hardware/fixing handling, and rounding. Then implement and compare sample cases against Excel before production use.
+## Local development
+
+```bash
+npm install
+cp .env.example .env
+npm run dev
+```
+
+On Windows PowerShell:
+
+```powershell
+Copy-Item .env.example .env
+```
+
+## GitHub update
+
+Replace the existing repository files with this project's files, preserving folder paths, then commit and push to `main`. Netlify should build the new commit automatically if auto-publishing is enabled.
+
+## Current scope / not yet implemented
+
+- User login, password management, admin-created accounts and real role-based access.
+- Production-grade RLS, audit trail and per-user case ownership.
+- Full report authoring, digital signature, final PDF generation and print dispatch.
+- ZIP backup/restore including attachments and verified archive deletion.
+- Assignment of cases to specific sonologists.
+
+The current role selector is a development preview only, not authentication or access control.
+
+
+## Version 0.2.2 changes
+- Added Approved By and approval timestamp to case lists and case details.
+- Sonologist enters their display name when approving or requesting changes (temporary test mode; real identity will come from authentication later).
+- Uploads now run in a small parallel pool, with a visible attachment progress indicator.
+- Case list refresh happens in the background after a successful save.
+- Re-run `supabase/schema.sql` once to add the new approval metadata columns; the migration uses `ADD COLUMN IF NOT EXISTS` and preserves existing cases.
+
+
+## Version 0.2.2 – Sonographer edit/delete controls
+- Sonographer can edit cases in any status, including approved cases. Editing preserves the current status and approval metadata.
+- Sonographer can delete cases only before approval.
+- Delete removes the case attachments from the private Storage bucket and then deletes the database row.
+- A database trigger blocks deletion of approved cases, even if a delete request bypasses the UI.
+- Edit audit fields `edited_by` and `edited_at` are recorded (test-mode identity until real login is implemented).
+
+Run the updated `supabase/schema.sql` in Supabase SQL Editor before deploying this version. The migration only adds columns and a trigger; it does not delete existing cases.
