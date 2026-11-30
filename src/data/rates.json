@@ -1,0 +1,2058 @@
+[
+  {
+    "code": "B 6",
+    "DUL": 136,
+    "CHM": 137,
+    "BROWN": 147,
+    "MULTI / BLACK": 153,
+    "WOOD": 171
+  },
+  {
+    "code": "D 11",
+    "DUL": 230,
+    "CHM": 231,
+    "BROWN": 247,
+    "MULTI / BLACK": 259,
+    "WOOD": 289
+  },
+  {
+    "code": "D 10",
+    "DUL": 514,
+    "CHM": 516,
+    "BROWN": 552,
+    "MULTI / BLACK": 578,
+    "WOOD": 645
+  },
+  {
+    "code": "D 10(1.6MM)",
+    "DUL": 647,
+    "CHM": 649,
+    "BROWN": 694,
+    "MULTI / BLACK": 727,
+    "WOOD": 811
+  },
+  {
+    "code": "D 10(2MM)",
+    "DUL": 797,
+    "CHM": 799,
+    "BROWN": 855,
+    "MULTI / BLACK": 895,
+    "WOOD": 999
+  },
+  {
+    "code": "D 10A(2MM)",
+    "DUL": 894,
+    "CHM": 896,
+    "BROWN": 959,
+    "MULTI / BLACK": 1004,
+    "WOOD": 1120
+  },
+  {
+    "code": "D 14",
+    "DUL": 352,
+    "CHM": 354,
+    "BROWN": 379,
+    "MULTI / BLACK": 396,
+    "WOOD": 443
+  },
+  {
+    "code": "D 15",
+    "DUL": 225,
+    "CHM": 227,
+    "BROWN": 243,
+    "MULTI / BLACK": 254,
+    "WOOD": 284
+  },
+  {
+    "code": "D 16",
+    "DUL": 591,
+    "CHM": 593,
+    "BROWN": 635,
+    "MULTI / BLACK": 664,
+    "WOOD": 741
+  },
+  {
+    "code": "D 16(1.6MM)",
+    "DUL": 682,
+    "CHM": 684,
+    "BROWN": 732,
+    "MULTI / BLACK": 766,
+    "WOOD": 855
+  },
+  {
+    "code": "D 16(2MM)",
+    "DUL": 836,
+    "CHM": 838,
+    "BROWN": 897,
+    "MULTI / BLACK": 939,
+    "WOOD": 1048
+  },
+  {
+    "code": "D 17",
+    "DUL": 516,
+    "CHM": 518,
+    "BROWN": 546,
+    "MULTI / BLACK": 565,
+    "WOOD": 617
+  },
+  {
+    "code": "D 18",
+    "DUL": 628,
+    "CHM": 630,
+    "BROWN": 674,
+    "MULTI / BLACK": 706,
+    "WOOD": 788
+  },
+  {
+    "code": "D 18(1.6MM)",
+    "DUL": 815,
+    "CHM": 817,
+    "BROWN": 874,
+    "MULTI / BLACK": 915,
+    "WOOD": 1021
+  },
+  {
+    "code": "D 18(2MM)",
+    "DUL": 1018,
+    "CHM": 1020,
+    "BROWN": 1091,
+    "MULTI / BLACK": 1142,
+    "WOOD": 1275
+  },
+  {
+    "code": "D 20 (2MM)",
+    "DUL": 659,
+    "CHM": 661,
+    "BROWN": 707,
+    "MULTI / BLACK": 740,
+    "WOOD": 826
+  },
+  {
+    "code": "D 22",
+    "DUL": 295,
+    "CHM": 297,
+    "BROWN": 318,
+    "MULTI / BLACK": 333,
+    "WOOD": 371
+  },
+  {
+    "code": "D 23",
+    "DUL": 447,
+    "CHM": 449,
+    "BROWN": 480,
+    "MULTI / BLACK": 503,
+    "WOOD": 561
+  },
+  {
+    "code": "D 24",
+    "DUL": 442,
+    "CHM": 444,
+    "BROWN": 475,
+    "MULTI / BLACK": 497,
+    "WOOD": 555
+  },
+  {
+    "code": "D 25",
+    "DUL": 346,
+    "CHM": 348,
+    "BROWN": 372,
+    "MULTI / BLACK": 390,
+    "WOOD": 435
+  },
+  {
+    "code": "D 26",
+    "DUL": 465,
+    "CHM": 467,
+    "BROWN": 500,
+    "MULTI / BLACK": 523,
+    "WOOD": 584
+  },
+  {
+    "code": "D 26A",
+    "DUL": 506,
+    "CHM": 508,
+    "BROWN": 544,
+    "MULTI / BLACK": 569,
+    "WOOD": 635
+  },
+  {
+    "code": "D-26A (1.6MM)",
+    "DUL": 535,
+    "CHM": 564,
+    "BROWN": 603,
+    "MULTI / BLACK": 632,
+    "WOOD": 705
+  },
+  {
+    "code": "D-26A (2MM)",
+    "DUL": 644,
+    "CHM": 663,
+    "BROWN": 710,
+    "MULTI / BLACK": 745,
+    "WOOD": 832
+  },
+  {
+    "code": "D 27",
+    "DUL": 524,
+    "CHM": 526,
+    "BROWN": 563,
+    "MULTI / BLACK": 589,
+    "WOOD": 658
+  },
+  {
+    "code": "D-27 (1.6MM)",
+    "DUL": 581,
+    "CHM": 616,
+    "BROWN": 659,
+    "MULTI / BLACK": 691,
+    "WOOD": 774
+  },
+  {
+    "code": "D-27 (2MM)",
+    "DUL": 731,
+    "CHM": 756,
+    "BROWN": 805,
+    "MULTI / BLACK": 844,
+    "WOOD": 947
+  },
+  {
+    "code": "D 28",
+    "DUL": 363,
+    "CHM": 365,
+    "BROWN": 391,
+    "MULTI / BLACK": 409,
+    "WOOD": 456
+  },
+  {
+    "code": "D 28A",
+    "DUL": 480,
+    "CHM": 482,
+    "BROWN": 516,
+    "MULTI / BLACK": 540,
+    "WOOD": 603
+  },
+  {
+    "code": "D 29",
+    "DUL": 273,
+    "CHM": 274,
+    "BROWN": 293,
+    "MULTI / BLACK": 307,
+    "WOOD": 343
+  },
+  {
+    "code": "D 29A",
+    "DUL": 330,
+    "CHM": 331,
+    "BROWN": 354,
+    "MULTI / BLACK": 371,
+    "WOOD": 414
+  },
+  {
+    "code": "D 29B",
+    "DUL": 169,
+    "CHM": 170,
+    "BROWN": 182,
+    "MULTI / BLACK": 190,
+    "WOOD": 213
+  },
+  {
+    "code": "D 29D",
+    "DUL": 273,
+    "CHM": 274,
+    "BROWN": 293,
+    "MULTI / BLACK": 307,
+    "WOOD": 343
+  },
+  {
+    "code": "D 29F",
+    "DUL": 124,
+    "CHM": 125,
+    "BROWN": 134,
+    "MULTI / BLACK": 140,
+    "WOOD": 156
+  },
+  {
+    "code": "D 29G",
+    "DUL": 328,
+    "CHM": 333,
+    "BROWN": 361,
+    "MULTI / BLACK": 374,
+    "WOOD": 418
+  },
+  {
+    "code": "D 29 (2mm)",
+    "DUL": 402,
+    "CHM": 404,
+    "BROWN": 432,
+    "MULTI / BLACK": 452,
+    "WOOD": 505
+  },
+  {
+    "code": "D 30",
+    "DUL": 436,
+    "CHM": 438,
+    "BROWN": 469,
+    "MULTI / BLACK": 491,
+    "WOOD": 548
+  },
+  {
+    "code": "D-30 (1.6MM)",
+    "DUL": 560,
+    "CHM": 566,
+    "BROWN": 581,
+    "MULTI / BLACK": 610,
+    "WOOD": 680
+  },
+  {
+    "code": "D-30 (2MM)",
+    "DUL": 651,
+    "CHM": 675,
+    "BROWN": 720,
+    "MULTI / BLACK": 756,
+    "WOOD": 805
+  },
+  {
+    "code": "D 31",
+    "DUL": 190,
+    "CHM": 191,
+    "BROWN": 204,
+    "MULTI / BLACK": 214,
+    "WOOD": 239
+  },
+  {
+    "code": "D 31A",
+    "DUL": 253,
+    "CHM": 254,
+    "BROWN": 272,
+    "MULTI / BLACK": 284,
+    "WOOD": 318
+  },
+  {
+    "code": "D 32",
+    "DUL": 105,
+    "CHM": 106,
+    "BROWN": 113,
+    "MULTI / BLACK": 119,
+    "WOOD": 133
+  },
+  {
+    "code": "D 32A",
+    "DUL": 186,
+    "CHM": 187,
+    "BROWN": 200,
+    "MULTI / BLACK": 209,
+    "WOOD": 234
+  },
+  {
+    "code": "D 33",
+    "DUL": 578,
+    "CHM": 580,
+    "BROWN": 621,
+    "MULTI / BLACK": 650,
+    "WOOD": 725
+  },
+  {
+    "code": "D 33(1.6MM)",
+    "DUL": 767,
+    "CHM": 769,
+    "BROWN": 823,
+    "MULTI / BLACK": 861,
+    "WOOD": 961
+  },
+  {
+    "code": "D 33(2MM)",
+    "DUL": 936,
+    "CHM": 938,
+    "BROWN": 1004,
+    "MULTI / BLACK": 1051,
+    "WOOD": 1173
+  },
+  {
+    "code": "D 34",
+    "DUL": 204,
+    "CHM": 215,
+    "BROWN": 229,
+    "MULTI / BLACK": 243,
+    "WOOD": 273
+  },
+  {
+    "code": "D 35",
+    "DUL": 494,
+    "CHM": 496,
+    "BROWN": 531,
+    "MULTI / BLACK": 556,
+    "WOOD": 620
+  },
+  {
+    "code": "D 35(1.6MM)",
+    "DUL": 631,
+    "CHM": 633,
+    "BROWN": 677,
+    "MULTI / BLACK": 709,
+    "WOOD": 791
+  },
+  {
+    "code": "D 35(2MM)",
+    "DUL": 763,
+    "CHM": 765,
+    "BROWN": 819,
+    "MULTI / BLACK": 857,
+    "WOOD": 956
+  },
+  {
+    "code": "D-35A (2MM)",
+    "DUL": 1018,
+    "CHM": 1058,
+    "BROWN": 1124,
+    "MULTI / BLACK": 1180,
+    "WOOD": 1263
+  },
+  {
+    "code": "D 37",
+    "DUL": 444,
+    "CHM": 455,
+    "BROWN": 485,
+    "MULTI / BLACK": 507,
+    "WOOD": 569
+  },
+  {
+    "code": "D 38",
+    "DUL": 798,
+    "CHM": 800,
+    "BROWN": 856,
+    "MULTI / BLACK": 896,
+    "WOOD": 1000
+  },
+  {
+    "code": "D 38B",
+    "DUL": 578,
+    "CHM": 580,
+    "BROWN": 621,
+    "MULTI / BLACK": 650,
+    "WOOD": 725
+  },
+  {
+    "code": "D 38D",
+    "DUL": 1001,
+    "CHM": 1022,
+    "BROWN": 1051,
+    "MULTI / BLACK": 1101,
+    "WOOD": 1198
+  },
+  {
+    "code": "D 38F",
+    "DUL": 674,
+    "CHM": 676,
+    "BROWN": 723,
+    "MULTI / BLACK": 757,
+    "WOOD": 845
+  },
+  {
+    "code": "D 40",
+    "DUL": 478,
+    "CHM": 480,
+    "BROWN": 514,
+    "MULTI / BLACK": 538,
+    "WOOD": 600
+  },
+  {
+    "code": "D 40 (1.6MM)",
+    "DUL": 540,
+    "CHM": 542,
+    "BROWN": 580,
+    "MULTI / BLACK": 607,
+    "WOOD": 678
+  },
+  {
+    "code": "D 40 (2MM)",
+    "DUL": 665,
+    "CHM": 667,
+    "BROWN": 714,
+    "MULTI / BLACK": 747,
+    "WOOD": 834
+  },
+  {
+    "code": "D 41",
+    "DUL": 182,
+    "CHM": 183,
+    "BROWN": 196,
+    "MULTI / BLACK": 205,
+    "WOOD": 229
+  },
+  {
+    "code": "D 41A",
+    "DUL": 150,
+    "CHM": 151,
+    "BROWN": 162,
+    "MULTI / BLACK": 169,
+    "WOOD": 188
+  },
+  {
+    "code": "D 41B",
+    "DUL": 146,
+    "CHM": 147,
+    "BROWN": 157,
+    "MULTI / BLACK": 165,
+    "WOOD": 184
+  },
+  {
+    "code": "D 42",
+    "DUL": 318,
+    "CHM": 320,
+    "BROWN": 342,
+    "MULTI / BLACK": 358,
+    "WOOD": 400
+  },
+  {
+    "code": "D 42A",
+    "DUL": 367,
+    "CHM": 369,
+    "BROWN": 395,
+    "MULTI / BLACK": 413,
+    "WOOD": 461
+  },
+  {
+    "code": "D 42F",
+    "DUL": 406,
+    "CHM": 408,
+    "BROWN": 437,
+    "MULTI / BLACK": 457,
+    "WOOD": 510
+  },
+  {
+    "code": "D 42H",
+    "DUL": 406,
+    "CHM": 408,
+    "BROWN": 437,
+    "MULTI / BLACK": 457,
+    "WOOD": 510
+  },
+  {
+    "code": "D 43",
+    "DUL": 304,
+    "CHM": 312,
+    "BROWN": 333,
+    "MULTI / BLACK": 348,
+    "WOOD": 389
+  },
+  {
+    "code": "D 44",
+    "DUL": 395,
+    "CHM": 397,
+    "BROWN": 425,
+    "MULTI / BLACK": 445,
+    "WOOD": 496
+  },
+  {
+    "code": "D 44A",
+    "DUL": 484,
+    "CHM": 486,
+    "BROWN": 520,
+    "MULTI / BLACK": 544,
+    "WOOD": 608
+  },
+  {
+    "code": "D 44A(2MM)",
+    "DUL": 656,
+    "CHM": 658,
+    "BROWN": 704,
+    "MULTI / BLACK": 737,
+    "WOOD": 823
+  },
+  {
+    "code": "D 45",
+    "DUL": 484,
+    "CHM": 486,
+    "BROWN": 520,
+    "MULTI / BLACK": 544,
+    "WOOD": 608
+  },
+  {
+    "code": "D 45A",
+    "DUL": 428,
+    "CHM": 430,
+    "BROWN": 460,
+    "MULTI / BLACK": 482,
+    "WOOD": 538
+  },
+  {
+    "code": "D 45A(1.6MM)",
+    "DUL": 540,
+    "CHM": 542,
+    "BROWN": 580,
+    "MULTI / BLACK": 607,
+    "WOOD": 678
+  },
+  {
+    "code": "D 45A(2MM)",
+    "DUL": 651,
+    "CHM": 653,
+    "BROWN": 699,
+    "MULTI / BLACK": 731,
+    "WOOD": 816
+  },
+  {
+    "code": "D 45B(1.6MM)",
+    "DUL": 591,
+    "CHM": 593,
+    "BROWN": 635,
+    "MULTI / BLACK": 664,
+    "WOOD": 741
+  },
+  {
+    "code": "D 45B(2MM)",
+    "DUL": 712,
+    "CHM": 714,
+    "BROWN": 764,
+    "MULTI / BLACK": 800,
+    "WOOD": 893
+  },
+  {
+    "code": "D 45C",
+    "DUL": 725,
+    "CHM": 727,
+    "BROWN": 778,
+    "MULTI / BLACK": 814,
+    "WOOD": 909
+  },
+  {
+    "code": "D 45D(1.6mm)",
+    "DUL": 524,
+    "CHM": 540,
+    "BROWN": 552,
+    "MULTI / BLACK": 580,
+    "WOOD": 650
+  },
+  {
+    "code": "D 45F",
+    "DUL": 534,
+    "CHM": 536,
+    "BROWN": 574,
+    "MULTI / BLACK": 600,
+    "WOOD": 670
+  },
+  {
+    "code": "D 46",
+    "DUL": 859,
+    "CHM": 861,
+    "BROWN": 921,
+    "MULTI / BLACK": 964,
+    "WOOD": 1076
+  },
+  {
+    "code": "D 46(1.6MM)",
+    "DUL": 1085,
+    "CHM": 1087,
+    "BROWN": 1163,
+    "MULTI / BLACK": 1217,
+    "WOOD": 1359
+  },
+  {
+    "code": "D 46(2MM)",
+    "DUL": 1331,
+    "CHM": 1333,
+    "BROWN": 1426,
+    "MULTI / BLACK": 1493,
+    "WOOD": 1666
+  },
+  {
+    "code": "D 48",
+    "DUL": 1180,
+    "CHM": 1182,
+    "BROWN": 1265,
+    "MULTI / BLACK": 1324,
+    "WOOD": 1478
+  },
+  {
+    "code": "D 48A(1.2mm)",
+    "DUL": 576,
+    "CHM": 578,
+    "BROWN": 618,
+    "MULTI / BLACK": 647,
+    "WOOD": 723
+  },
+  {
+    "code": "D 48A(1.4MM)",
+    "DUL": 657,
+    "CHM": 659,
+    "BROWN": 705,
+    "MULTI / BLACK": 738,
+    "WOOD": 824
+  },
+  {
+    "code": "D 48A(2MM)",
+    "DUL": 919,
+    "CHM": 921,
+    "BROWN": 985,
+    "MULTI / BLACK": 1032,
+    "WOOD": 1151
+  },
+  {
+    "code": "D 48B(1.6MM)",
+    "DUL": 501,
+    "CHM": 503,
+    "BROWN": 538,
+    "MULTI / BLACK": 563,
+    "WOOD": 629
+  },
+  {
+    "code": "D 49",
+    "DUL": 204,
+    "CHM": 205,
+    "BROWN": 222,
+    "MULTI / BLACK": 229,
+    "WOOD": 257
+  },
+  {
+    "code": "D 50",
+    "DUL": 551,
+    "CHM": 553,
+    "BROWN": 592,
+    "MULTI / BLACK": 619,
+    "WOOD": 691
+  },
+  {
+    "code": "D 50(1.6MM)",
+    "DUL": 705,
+    "CHM": 707,
+    "BROWN": 756,
+    "MULTI / BLACK": 792,
+    "WOOD": 884
+  },
+  {
+    "code": "D 50 (2MM)",
+    "DUL": 849,
+    "CHM": 851,
+    "BROWN": 911,
+    "MULTI / BLACK": 953,
+    "WOOD": 1064
+  },
+  {
+    "code": "D 50A",
+    "DUL": 488,
+    "CHM": 490,
+    "BROWN": 524,
+    "MULTI / BLACK": 549,
+    "WOOD": 613
+  },
+  {
+    "code": "D 50A(1.6MM)",
+    "DUL": 582,
+    "CHM": 584,
+    "BROWN": 625,
+    "MULTI / BLACK": 654,
+    "WOOD": 730
+  },
+  {
+    "code": "D 50A(2MM)",
+    "DUL": 708,
+    "CHM": 710,
+    "BROWN": 760,
+    "MULTI / BLACK": 795,
+    "WOOD": 888
+  },
+  {
+    "code": "D 50B(1.6MM)",
+    "DUL": 886,
+    "CHM": 888,
+    "BROWN": 950,
+    "MULTI / BLACK": 995,
+    "WOOD": 1110
+  },
+  {
+    "code": "D 51",
+    "DUL": 530,
+    "CHM": 541,
+    "BROWN": 566,
+    "MULTI / BLACK": 575,
+    "WOOD": 667
+  },
+  {
+    "code": "D 51(2MM)",
+    "DUL": 819,
+    "CHM": 832,
+    "BROWN": 892,
+    "MULTI / BLACK": 932,
+    "WOOD": 1040
+  },
+  {
+    "code": "D 51A",
+    "DUL": 451,
+    "CHM": 453,
+    "BROWN": 485,
+    "MULTI / BLACK": 507,
+    "WOOD": 566
+  },
+  {
+    "code": "D 51A(1.6MM)",
+    "DUL": 557,
+    "CHM": 559,
+    "BROWN": 598,
+    "MULTI / BLACK": 626,
+    "WOOD": 699
+  },
+  {
+    "code": "D 51A(2MM)",
+    "DUL": 672,
+    "CHM": 674,
+    "BROWN": 721,
+    "MULTI / BLACK": 755,
+    "WOOD": 843
+  },
+  {
+    "code": "D 51B",
+    "DUL": 537,
+    "CHM": 549,
+    "BROWN": 565,
+    "MULTI / BLACK": 593,
+    "WOOD": 781
+  },
+  {
+    "code": "D 51C",
+    "DUL": 819,
+    "CHM": 821,
+    "BROWN": 878,
+    "MULTI / BLACK": 920,
+    "WOOD": 1026
+  },
+  {
+    "code": "D 51C (1.6mm)",
+    "DUL": 1039,
+    "CHM": 1041,
+    "BROWN": 1114,
+    "MULTI / BLACK": 1166,
+    "WOOD": 1301
+  },
+  {
+    "code": "D 51C(2MM)",
+    "DUL": 1270,
+    "CHM": 1272,
+    "BROWN": 1361,
+    "MULTI / BLACK": 1425,
+    "WOOD": 1590
+  },
+  {
+    "code": "D 51F",
+    "DUL": 528,
+    "CHM": 530,
+    "BROWN": 567,
+    "MULTI / BLACK": 594,
+    "WOOD": 663
+  },
+  {
+    "code": "D 51F (1.6MM)",
+    "DUL": 663,
+    "CHM": 665,
+    "BROWN": 712,
+    "MULTI / BLACK": 745,
+    "WOOD": 831
+  },
+  {
+    "code": "D 51H (1.6MM)",
+    "DUL": 663,
+    "CHM": 665,
+    "BROWN": 712,
+    "MULTI / BLACK": 745,
+    "WOOD": 831
+  },
+  {
+    "code": "D 51F (2MM)",
+    "DUL": 802,
+    "CHM": 804,
+    "BROWN": 860,
+    "MULTI / BLACK": 900,
+    "WOOD": 1005
+  },
+  {
+    "code": "D 51H (2MM)",
+    "DUL": 802,
+    "CHM": 804,
+    "BROWN": 860,
+    "MULTI / BLACK": 900,
+    "WOOD": 1005
+  },
+  {
+    "code": "D 52",
+    "DUL": 432,
+    "CHM": 434,
+    "BROWN": 464,
+    "MULTI / BLACK": 486,
+    "WOOD": 543
+  },
+  {
+    "code": "D 53",
+    "DUL": 575,
+    "CHM": 584,
+    "BROWN": 604,
+    "MULTI / BLACK": 634,
+    "WOOD": 694
+  },
+  {
+    "code": "D 53(2MM)",
+    "DUL": 912,
+    "CHM": 930,
+    "BROWN": 959,
+    "MULTI / BLACK": 1006,
+    "WOOD": 1080
+  },
+  {
+    "code": "D 53A",
+    "DUL": 525,
+    "CHM": 537,
+    "BROWN": 553,
+    "MULTI / BLACK": 580,
+    "WOOD": 646
+  },
+  {
+    "code": "D 54",
+    "DUL": 487,
+    "CHM": 502,
+    "BROWN": 533,
+    "MULTI / BLACK": 559,
+    "WOOD": 627
+  },
+  {
+    "code": "D 54A",
+    "DUL": 395,
+    "CHM": 397,
+    "BROWN": 425,
+    "MULTI / BLACK": 445,
+    "WOOD": 496
+  },
+  {
+    "code": "D 54A(1.6MM)",
+    "DUL": 482,
+    "CHM": 484,
+    "BROWN": 518,
+    "MULTI / BLACK": 542,
+    "WOOD": 605
+  },
+  {
+    "code": "D 54A(2MM)",
+    "DUL": 578,
+    "CHM": 580,
+    "BROWN": 621,
+    "MULTI / BLACK": 650,
+    "WOOD": 725
+  },
+  {
+    "code": "D 54C",
+    "DUL": 696,
+    "CHM": 698,
+    "BROWN": 747,
+    "MULTI / BLACK": 782,
+    "WOOD": 873
+  },
+  {
+    "code": "D 54F",
+    "DUL": 484,
+    "CHM": 486,
+    "BROWN": 520,
+    "MULTI / BLACK": 544,
+    "WOOD": 608
+  },
+  {
+    "code": "D 54H",
+    "DUL": 484,
+    "CHM": 486,
+    "BROWN": 520,
+    "MULTI / BLACK": 544,
+    "WOOD": 608
+  },
+  {
+    "code": "D 54F (1.6MM)",
+    "DUL": 580,
+    "CHM": 582,
+    "BROWN": 623,
+    "MULTI / BLACK": 652,
+    "WOOD": 728
+  },
+  {
+    "code": "D 54F (2MM)",
+    "DUL": 700,
+    "CHM": 702,
+    "BROWN": 751,
+    "MULTI / BLACK": 786,
+    "WOOD": 878
+  },
+  {
+    "code": "D 57",
+    "DUL": 757,
+    "CHM": 761,
+    "BROWN": 814,
+    "MULTI / BLACK": 852,
+    "WOOD": 950
+  },
+  {
+    "code": "D 58",
+    "DUL": 506,
+    "CHM": 508,
+    "BROWN": 545,
+    "MULTI / BLACK": 570,
+    "WOOD": 636
+  },
+  {
+    "code": "D 59 A (SCREW)",
+    "DUL": 548,
+    "CHM": 550,
+    "BROWN": 589,
+    "MULTI / BLACK": 616,
+    "WOOD": 688
+  },
+  {
+    "code": "D 59(1.6MM)",
+    "DUL": 626,
+    "CHM": 628,
+    "BROWN": 672,
+    "MULTI / BLACK": 703,
+    "WOOD": 785
+  },
+  {
+    "code": "D 59(2MM)",
+    "DUL": 744,
+    "CHM": 746,
+    "BROWN": 798,
+    "MULTI / BLACK": 836,
+    "WOOD": 933
+  },
+  {
+    "code": "D 60",
+    "DUL": 315,
+    "CHM": 317,
+    "BROWN": 339,
+    "MULTI / BLACK": 355,
+    "WOOD": 396
+  },
+  {
+    "code": "D 60A",
+    "DUL": 400,
+    "CHM": 408,
+    "BROWN": 433,
+    "MULTI / BLACK": 458,
+    "WOOD": 507
+  },
+  {
+    "code": "D 61",
+    "DUL": 512,
+    "CHM": 514,
+    "BROWN": 550,
+    "MULTI / BLACK": 576,
+    "WOOD": 643
+  },
+  {
+    "code": "D 61A (1.4MM)",
+    "DUL": 522,
+    "CHM": 529,
+    "BROWN": 549,
+    "MULTI / BLACK": 577,
+    "WOOD": 661
+  },
+  {
+    "code": "E 10",
+    "DUL": 406,
+    "CHM": 408,
+    "BROWN": 437,
+    "MULTI / BLACK": 457,
+    "WOOD": 510
+  },
+  {
+    "code": "E 10 (1.6MM)",
+    "DUL": 570,
+    "CHM": 572,
+    "BROWN": 612,
+    "MULTI / BLACK": 641,
+    "WOOD": 715
+  },
+  {
+    "code": "E 11",
+    "DUL": 162,
+    "CHM": 163,
+    "BROWN": 174,
+    "MULTI / BLACK": 183,
+    "WOOD": 204
+  },
+  {
+    "code": "E 14",
+    "DUL": 292,
+    "CHM": 294,
+    "BROWN": 315,
+    "MULTI / BLACK": 329,
+    "WOOD": 368
+  },
+  {
+    "code": "E 15",
+    "DUL": 182,
+    "CHM": 183,
+    "BROWN": 196,
+    "MULTI / BLACK": 205,
+    "WOOD": 229
+  },
+  {
+    "code": "E 16",
+    "DUL": 437,
+    "CHM": 439,
+    "BROWN": 470,
+    "MULTI / BLACK": 492,
+    "WOOD": 549
+  },
+  {
+    "code": "E 16(1.6MM)",
+    "DUL": 557,
+    "CHM": 559,
+    "BROWN": 598,
+    "MULTI / BLACK": 626,
+    "WOOD": 699
+  },
+  {
+    "code": "E 18",
+    "DUL": 552,
+    "CHM": 554,
+    "BROWN": 593,
+    "MULTI / BLACK": 620,
+    "WOOD": 693
+  },
+  {
+    "code": "E 20",
+    "DUL": 386,
+    "CHM": 388,
+    "BROWN": 415,
+    "MULTI / BLACK": 435,
+    "WOOD": 485
+  },
+  {
+    "code": "EF 22",
+    "DUL": 226,
+    "CHM": 228,
+    "BROWN": 244,
+    "MULTI / BLACK": 255,
+    "WOOD": 285
+  },
+  {
+    "code": "EF 24",
+    "DUL": 386,
+    "CHM": 388,
+    "BROWN": 415,
+    "MULTI / BLACK": 435,
+    "WOOD": 485
+  },
+  {
+    "code": "EF 25",
+    "DUL": 296,
+    "CHM": 298,
+    "BROWN": 319,
+    "MULTI / BLACK": 334,
+    "WOOD": 373
+  },
+  {
+    "code": "EF 26",
+    "DUL": 386,
+    "CHM": 388,
+    "BROWN": 415,
+    "MULTI / BLACK": 435,
+    "WOOD": 485
+  },
+  {
+    "code": "EF 27",
+    "DUL": 386,
+    "CHM": 388,
+    "BROWN": 415,
+    "MULTI / BLACK": 435,
+    "WOOD": 485
+  },
+  {
+    "code": "EF 28",
+    "DUL": 254,
+    "CHM": 256,
+    "BROWN": 274,
+    "MULTI / BLACK": 287,
+    "WOOD": 320
+  },
+  {
+    "code": "EF 30",
+    "DUL": 295,
+    "CHM": 297,
+    "BROWN": 318,
+    "MULTI / BLACK": 333,
+    "WOOD": 371
+  },
+  {
+    "code": "ET 23",
+    "DUL": 273,
+    "CHM": 274,
+    "BROWN": 293,
+    "MULTI / BLACK": 307,
+    "WOOD": 343
+  },
+  {
+    "code": "ET 24",
+    "DUL": 295,
+    "CHM": 297,
+    "BROWN": 318,
+    "MULTI / BLACK": 333,
+    "WOOD": 371
+  },
+  {
+    "code": "ET 24A",
+    "DUL": 334,
+    "CHM": 336,
+    "BROWN": 360,
+    "MULTI / BLACK": 376,
+    "WOOD": 420
+  },
+  {
+    "code": "ET 26",
+    "DUL": 409,
+    "CHM": 411,
+    "BROWN": 440,
+    "MULTI / BLACK": 460,
+    "WOOD": 514
+  },
+  {
+    "code": "ET 28",
+    "DUL": 295,
+    "CHM": 297,
+    "BROWN": 318,
+    "MULTI / BLACK": 333,
+    "WOOD": 371
+  },
+  {
+    "code": "ET 30",
+    "DUL": 352,
+    "CHM": 354,
+    "BROWN": 379,
+    "MULTI / BLACK": 396,
+    "WOOD": 443
+  },
+  {
+    "code": "EC 26B",
+    "DUL": 640,
+    "CHM": 642,
+    "BROWN": 687,
+    "MULTI / BLACK": 719,
+    "WOOD": 803
+  },
+  {
+    "code": "EC 30B",
+    "DUL": 551,
+    "CHM": 553,
+    "BROWN": 592,
+    "MULTI / BLACK": 619,
+    "WOOD": 691
+  },
+  {
+    "code": "EC 26F",
+    "DUL": 797,
+    "CHM": 799,
+    "BROWN": 855,
+    "MULTI / BLACK": 895,
+    "WOOD": 999
+  },
+  {
+    "code": "EC 30F",
+    "DUL": 682,
+    "CHM": 684,
+    "BROWN": 732,
+    "MULTI / BLACK": 766,
+    "WOOD": 855
+  },
+  {
+    "code": "EC 23",
+    "DUL": 283,
+    "CHM": 285,
+    "BROWN": 305,
+    "MULTI / BLACK": 319,
+    "WOOD": 356
+  },
+  {
+    "code": "EC 28",
+    "DUL": 363,
+    "CHM": 365,
+    "BROWN": 391,
+    "MULTI / BLACK": 409,
+    "WOOD": 456
+  },
+  {
+    "code": "EC 24",
+    "DUL": 343,
+    "CHM": 345,
+    "BROWN": 369,
+    "MULTI / BLACK": 386,
+    "WOOD": 431
+  },
+  {
+    "code": "EC 24A",
+    "DUL": 308,
+    "CHM": 314,
+    "BROWN": 324,
+    "MULTI / BLACK": 339,
+    "WOOD": 371
+  },
+  {
+    "code": "AA 23 (M-23AA)",
+    "DUL": 532,
+    "CHM": 534,
+    "BROWN": 571,
+    "MULTI / BLACK": 598,
+    "WOOD": 668
+  },
+  {
+    "code": "AA 28 (M-28AA)",
+    "DUL": 611,
+    "CHM": 613,
+    "BROWN": 656,
+    "MULTI / BLACK": 687,
+    "WOOD": 766
+  },
+  {
+    "code": "M 23",
+    "DUL": 352,
+    "CHM": 354,
+    "BROWN": 379,
+    "MULTI / BLACK": 396,
+    "WOOD": 443
+  },
+  {
+    "code": "M 23A (MC-23)",
+    "DUL": 363,
+    "CHM": 365,
+    "BROWN": 391,
+    "MULTI / BLACK": 409,
+    "WOOD": 456
+  },
+  {
+    "code": "M 24",
+    "DUL": 418,
+    "CHM": 420,
+    "BROWN": 449,
+    "MULTI / BLACK": 470,
+    "WOOD": 525
+  },
+  {
+    "code": "M 24A",
+    "DUL": 369,
+    "CHM": 371,
+    "BROWN": 397,
+    "MULTI / BLACK": 416,
+    "WOOD": 464
+  },
+  {
+    "code": "M 26",
+    "DUL": 580,
+    "CHM": 582,
+    "BROWN": 623,
+    "MULTI / BLACK": 652,
+    "WOOD": 728
+  },
+  {
+    "code": "M 26F",
+    "DUL": 678,
+    "CHM": 680,
+    "BROWN": 728,
+    "MULTI / BLACK": 762,
+    "WOOD": 850
+  },
+  {
+    "code": "M 28",
+    "DUL": 429,
+    "CHM": 431,
+    "BROWN": 461,
+    "MULTI / BLACK": 483,
+    "WOOD": 539
+  },
+  {
+    "code": "M 28A (MC-28)",
+    "DUL": 436,
+    "CHM": 438,
+    "BROWN": 469,
+    "MULTI / BLACK": 491,
+    "WOOD": 548
+  },
+  {
+    "code": "M 30",
+    "DUL": 520,
+    "CHM": 522,
+    "BROWN": 559,
+    "MULTI / BLACK": 585,
+    "WOOD": 653
+  },
+  {
+    "code": "M 30F",
+    "DUL": 610,
+    "CHM": 612,
+    "BROWN": 655,
+    "MULTI / BLACK": 685,
+    "WOOD": 765
+  },
+  {
+    "code": "DC 26",
+    "DUL": 775,
+    "CHM": 777,
+    "BROWN": 831,
+    "MULTI / BLACK": 870,
+    "WOOD": 971
+  },
+  {
+    "code": "DC 30",
+    "DUL": 682,
+    "CHM": 684,
+    "BROWN": 732,
+    "MULTI / BLACK": 766,
+    "WOOD": 855
+  },
+  {
+    "code": "DC 30A",
+    "DUL": 728,
+    "CHM": 730,
+    "BROWN": 781,
+    "MULTI / BLACK": 818,
+    "WOOD": 913
+  },
+  {
+    "code": "DC 26A",
+    "DUL": 842,
+    "CHM": 844,
+    "BROWN": 903,
+    "MULTI / BLACK": 945,
+    "WOOD": 1055
+  },
+  {
+    "code": "DC 30B",
+    "DUL": 614,
+    "CHM": 616,
+    "BROWN": 659,
+    "MULTI / BLACK": 690,
+    "WOOD": 770
+  },
+  {
+    "code": "DC 26B",
+    "DUL": 724,
+    "CHM": 726,
+    "BROWN": 777,
+    "MULTI / BLACK": 813,
+    "WOOD": 908
+  },
+  {
+    "code": "DC 30C",
+    "DUL": 672,
+    "CHM": 674,
+    "BROWN": 721,
+    "MULTI / BLACK": 755,
+    "WOOD": 843
+  },
+  {
+    "code": "DC 26C",
+    "DUL": 774,
+    "CHM": 776,
+    "BROWN": 830,
+    "MULTI / BLACK": 869,
+    "WOOD": 970
+  },
+  {
+    "code": "DC 26E",
+    "DUL": 797,
+    "CHM": 799,
+    "BROWN": 855,
+    "MULTI / BLACK": 895,
+    "WOOD": 999
+  },
+  {
+    "code": "DC 26F",
+    "DUL": 878,
+    "CHM": 880,
+    "BROWN": 942,
+    "MULTI / BLACK": 986,
+    "WOOD": 1100
+  },
+  {
+    "code": "DC 26H",
+    "DUL": 878,
+    "CHM": 880,
+    "BROWN": 942,
+    "MULTI / BLACK": 986,
+    "WOOD": 1100
+  },
+  {
+    "code": "DC 26J",
+    "DUL": 869,
+    "CHM": 872,
+    "BROWN": 933,
+    "MULTI / BLACK": 977,
+    "WOOD": 1090
+  },
+  {
+    "code": "DC 30E",
+    "DUL": 682,
+    "CHM": 684,
+    "BROWN": 732,
+    "MULTI / BLACK": 766,
+    "WOOD": 855
+  },
+  {
+    "code": "DC 30F",
+    "DUL": 752,
+    "CHM": 754,
+    "BROWN": 807,
+    "MULTI / BLACK": 844,
+    "WOOD": 943
+  },
+  {
+    "code": "DC 30H",
+    "DUL": 752,
+    "CHM": 754,
+    "BROWN": 807,
+    "MULTI / BLACK": 844,
+    "WOOD": 943
+  },
+  {
+    "code": "DC 30J",
+    "DUL": 751,
+    "CHM": 753,
+    "BROWN": 807,
+    "MULTI / BLACK": 844,
+    "WOOD": 943
+  },
+  {
+    "code": "DC 26G",
+    "DUL": 953,
+    "CHM": 974,
+    "BROWN": 1006,
+    "MULTI / BLACK": 1057,
+    "WOOD": 1189
+  },
+  {
+    "code": "DC 30G",
+    "DUL": 811,
+    "CHM": 830,
+    "BROWN": 851,
+    "MULTI / BLACK": 894,
+    "WOOD": 1003
+  },
+  {
+    "code": "M-23",
+    "DUL": 443,
+    "CHM": 445,
+    "BROWN": 476,
+    "MULTI / BLACK": 498,
+    "WOOD": 556
+  },
+  {
+    "code": "M-23A-(MC-23)",
+    "DUL": 480,
+    "CHM": 482,
+    "BROWN": 516,
+    "MULTI / BLACK": 540,
+    "WOOD": 603
+  },
+  {
+    "code": "M-24",
+    "DUL": 495,
+    "CHM": 497,
+    "BROWN": 532,
+    "MULTI / BLACK": 557,
+    "WOOD": 621
+  },
+  {
+    "code": "M-24A",
+    "DUL": 472,
+    "CHM": 474,
+    "BROWN": 507,
+    "MULTI / BLACK": 531,
+    "WOOD": 593
+  },
+  {
+    "code": "M-26",
+    "DUL": 708,
+    "CHM": 710,
+    "BROWN": 760,
+    "MULTI / BLACK": 795,
+    "WOOD": 888
+  },
+  {
+    "code": "M-28",
+    "DUL": 532,
+    "CHM": 534,
+    "BROWN": 571,
+    "MULTI / BLACK": 598,
+    "WOOD": 668
+  },
+  {
+    "code": "M-28A-(MC-28)",
+    "DUL": 551,
+    "CHM": 553,
+    "BROWN": 592,
+    "MULTI / BLACK": 619,
+    "WOOD": 691
+  },
+  {
+    "code": "M-30",
+    "DUL": 608,
+    "CHM": 610,
+    "BROWN": 653,
+    "MULTI / BLACK": 683,
+    "WOOD": 763
+  },
+  {
+    "code": "M-26F",
+    "DUL": 809,
+    "CHM": 811,
+    "BROWN": 868,
+    "MULTI / BLACK": 908,
+    "WOOD": 1014
+  },
+  {
+    "code": "M-30F",
+    "DUL": 711,
+    "CHM": 713,
+    "BROWN": 763,
+    "MULTI / BLACK": 799,
+    "WOOD": 891
+  },
+  {
+    "code": "AA-23-(M-23AA)",
+    "DUL": 697,
+    "CHM": 699,
+    "BROWN": 748,
+    "MULTI / BLACK": 783,
+    "WOOD": 874
+  },
+  {
+    "code": "AA-28-(M-28AA)",
+    "DUL": 765,
+    "CHM": 767,
+    "BROWN": 821,
+    "MULTI / BLACK": 859,
+    "WOOD": 959
+  },
+  {
+    "code": "DC-26B",
+    "DUL": 900,
+    "CHM": 902,
+    "BROWN": 965,
+    "MULTI / BLACK": 1010,
+    "WOOD": 1128
+  },
+  {
+    "code": "DC-30B",
+    "DUL": 757,
+    "CHM": 759,
+    "BROWN": 812,
+    "MULTI / BLACK": 850,
+    "WOOD": 949
+  },
+  {
+    "code": "DC-26C",
+    "DUL": 955,
+    "CHM": 957,
+    "BROWN": 1024,
+    "MULTI / BLACK": 1072,
+    "WOOD": 1196
+  },
+  {
+    "code": "DC-30C",
+    "DUL": 815,
+    "CHM": 817,
+    "BROWN": 874,
+    "MULTI / BLACK": 915,
+    "WOOD": 1021
+  },
+  {
+    "code": "DC-26E",
+    "DUL": 1009,
+    "CHM": 1011,
+    "BROWN": 1082,
+    "MULTI / BLACK": 1132,
+    "WOOD": 1264
+  },
+  {
+    "code": "DC-30E",
+    "DUL": 867,
+    "CHM": 869,
+    "BROWN": 930,
+    "MULTI / BLACK": 973,
+    "WOOD": 1086
+  },
+  {
+    "code": "DC-26F",
+    "DUL": 1047,
+    "CHM": 1049,
+    "BROWN": 1122,
+    "MULTI / BLACK": 1175,
+    "WOOD": 1311
+  },
+  {
+    "code": "DC-26H",
+    "DUL": 1047,
+    "CHM": 1049,
+    "BROWN": 1122,
+    "MULTI / BLACK": 1175,
+    "WOOD": 1311
+  },
+  {
+    "code": "DC-30F",
+    "DUL": 909,
+    "CHM": 911,
+    "BROWN": 975,
+    "MULTI / BLACK": 1020,
+    "WOOD": 1139
+  },
+  {
+    "code": "DC-30H",
+    "DUL": 909,
+    "CHM": 911,
+    "BROWN": 975,
+    "MULTI / BLACK": 1020,
+    "WOOD": 1139
+  },
+  {
+    "code": "DC-26L",
+    "DUL": 1001,
+    "CHM": 1018,
+    "BROWN": 1089,
+    "MULTI / BLACK": 1141,
+    "WOOD": 1268
+  },
+  {
+    "code": "DC-30L",
+    "DUL": 852,
+    "CHM": 869,
+    "BROWN": 932,
+    "MULTI / BLACK": 974,
+    "WOOD": 1088
+  },
+  {
+    "code": "DC-26J",
+    "DUL": 1088,
+    "CHM": 1090,
+    "BROWN": 1166,
+    "MULTI / BLACK": 1221,
+    "WOOD": 1363
+  },
+  {
+    "code": "DC-30J",
+    "DUL": 962,
+    "CHM": 965,
+    "BROWN": 1034,
+    "MULTI / BLACK": 1081,
+    "WOOD": 1206
+  },
+  {
+    "code": "AA 23 (M-23AA) 2mm",
+    "DUL": 861,
+    "CHM": 863,
+    "BROWN": 923,
+    "MULTI / BLACK": 967,
+    "WOOD": 1079
+  },
+  {
+    "code": "AA 28 (M-28AA) 2mm",
+    "DUL": 940,
+    "CHM": 942,
+    "BROWN": 1008,
+    "MULTI / BLACK": 1055,
+    "WOOD": 1178
+  },
+  {
+    "code": "DC 30A 2mm",
+    "DUL": 1147,
+    "CHM": 1149,
+    "BROWN": 1229,
+    "MULTI / BLACK": 1287,
+    "WOOD": 1436
+  },
+  {
+    "code": "DC 26A 2mm",
+    "DUL": 1271,
+    "CHM": 1273,
+    "BROWN": 1362,
+    "MULTI / BLACK": 1426,
+    "WOOD": 1591
+  },
+  {
+    "code": "DC 30B 2mm",
+    "DUL": 900,
+    "CHM": 902,
+    "BROWN": 965,
+    "MULTI / BLACK": 1010,
+    "WOOD": 1128
+  },
+  {
+    "code": "DC 26B 2mm",
+    "DUL": 1065,
+    "CHM": 1067,
+    "BROWN": 1142,
+    "MULTI / BLACK": 1195,
+    "WOOD": 1334
+  },
+  {
+    "code": "DC 30C 2mm",
+    "DUL": 963,
+    "CHM": 965,
+    "BROWN": 1033,
+    "MULTI / BLACK": 1081,
+    "WOOD": 1206
+  },
+  {
+    "code": "DC 26C 2mm",
+    "DUL": 1139,
+    "CHM": 1141,
+    "BROWN": 1221,
+    "MULTI / BLACK": 1278,
+    "WOOD": 1426
+  },
+  {
+    "code": "DC 30F 2mm",
+    "DUL": 1065,
+    "CHM": 1067,
+    "BROWN": 1142,
+    "MULTI / BLACK": 1195,
+    "WOOD": 1334
+  },
+  {
+    "code": "DC 26F 2mm",
+    "DUL": 1242,
+    "CHM": 1244,
+    "BROWN": 1331,
+    "MULTI / BLACK": 1393,
+    "WOOD": 1555
+  },
+  {
+    "code": "DC 26L 2mm",
+    "DUL": 1244,
+    "CHM": 1265,
+    "BROWN": 1355,
+    "MULTI / BLACK": 1418,
+    "WOOD": 1582
+  },
+  {
+    "code": "DC 30L 2mm",
+    "DUL": 1040,
+    "CHM": 1055,
+    "BROWN": 1129,
+    "MULTI / BLACK": 1186,
+    "WOOD": 1316
+  },
+  {
+    "code": "M 23 2mm",
+    "DUL": 540,
+    "CHM": 542,
+    "BROWN": 580,
+    "MULTI / BLACK": 607,
+    "WOOD": 678
+  },
+  {
+    "code": "M 23A (MC-23) 2mm",
+    "DUL": 588,
+    "CHM": 590,
+    "BROWN": 631,
+    "MULTI / BLACK": 661,
+    "WOOD": 738
+  },
+  {
+    "code": "M 23B 2mm",
+    "DUL": 511,
+    "CHM": 513,
+    "BROWN": 549,
+    "MULTI / BLACK": 575,
+    "WOOD": 641
+  },
+  {
+    "code": "M 24 2mm",
+    "DUL": 603,
+    "CHM": 605,
+    "BROWN": 647,
+    "MULTI / BLACK": 678,
+    "WOOD": 756
+  },
+  {
+    "code": "M 24A 2mm",
+    "DUL": 570,
+    "CHM": 572,
+    "BROWN": 612,
+    "MULTI / BLACK": 641,
+    "WOOD": 715
+  },
+  {
+    "code": "M 24B 2mm",
+    "DUL": 539,
+    "CHM": 541,
+    "BROWN": 579,
+    "MULTI / BLACK": 606,
+    "WOOD": 676
+  },
+  {
+    "code": "M 26 2mm",
+    "DUL": 834,
+    "CHM": 836,
+    "BROWN": 895,
+    "MULTI / BLACK": 936,
+    "WOOD": 1045
+  },
+  {
+    "code": "M 28 2mm",
+    "DUL": 643,
+    "CHM": 645,
+    "BROWN": 690,
+    "MULTI / BLACK": 722,
+    "WOOD": 806
+  },
+  {
+    "code": "M 28A (MC-28) 2mm",
+    "DUL": 642,
+    "CHM": 644,
+    "BROWN": 689,
+    "MULTI / BLACK": 721,
+    "WOOD": 805
+  },
+  {
+    "code": "M 28B 2mm",
+    "DUL": 605,
+    "CHM": 607,
+    "BROWN": 649,
+    "MULTI / BLACK": 680,
+    "WOOD": 759
+  },
+  {
+    "code": "M 30 2mm",
+    "DUL": 714,
+    "CHM": 716,
+    "BROWN": 766,
+    "MULTI / BLACK": 802,
+    "WOOD": 895
+  },
+  {
+    "code": "DG 23 (1.6MM)",
+    "DUL": 636,
+    "CHM": 638,
+    "BROWN": 683,
+    "MULTI / BLACK": 715,
+    "WOOD": 798
+  },
+  {
+    "code": "DG 23(2MM)",
+    "DUL": 757,
+    "CHM": 759,
+    "BROWN": 812,
+    "MULTI / BLACK": 850,
+    "WOOD": 949
+  },
+  {
+    "code": "DG 23A",
+    "DUL": 689,
+    "CHM": 691,
+    "BROWN": 739,
+    "MULTI / BLACK": 774,
+    "WOOD": 864
+  },
+  {
+    "code": "DG 24A",
+    "DUL": 472,
+    "CHM": 475,
+    "BROWN": 507,
+    "MULTI / BLACK": 531,
+    "WOOD": 594
+  },
+  {
+    "code": "DG 26 (1.6MM)",
+    "DUL": 1118,
+    "CHM": 1120,
+    "BROWN": 1198,
+    "MULTI / BLACK": 1254,
+    "WOOD": 1400
+  },
+  {
+    "code": "DG 26(2MM)",
+    "DUL": 1349,
+    "CHM": 1351,
+    "BROWN": 1446,
+    "MULTI / BLACK": 1513,
+    "WOOD": 1689
+  },
+  {
+    "code": "DG 28",
+    "DUL": 220,
+    "CHM": 222,
+    "BROWN": 238,
+    "MULTI / BLACK": 249,
+    "WOOD": 278
+  },
+  {
+    "code": "DG 29",
+    "DUL": 351,
+    "CHM": 352,
+    "BROWN": 377,
+    "MULTI / BLACK": 394,
+    "WOOD": 440
+  },
+  {
+    "code": "HD 1",
+    "DUL": 819,
+    "CHM": 821,
+    "BROWN": 878,
+    "MULTI / BLACK": 920,
+    "WOOD": 1026
+  },
+  {
+    "code": "HD 2",
+    "DUL": 819,
+    "CHM": 821,
+    "BROWN": 878,
+    "MULTI / BLACK": 920,
+    "WOOD": 1026
+  },
+  {
+    "code": "HD 3",
+    "DUL": 1271,
+    "CHM": 1273,
+    "BROWN": 1362,
+    "MULTI / BLACK": 1426,
+    "WOOD": 1591
+  },
+  {
+    "code": "HD 4",
+    "DUL": 733,
+    "CHM": 735,
+    "BROWN": 786,
+    "MULTI / BLACK": 823,
+    "WOOD": 919
+  },
+  {
+    "code": "HD 6",
+    "DUL": 888,
+    "CHM": 890,
+    "BROWN": 952,
+    "MULTI / BLACK": 997,
+    "WOOD": 1113
+  },
+  {
+    "code": "HD 7",
+    "DUL": 250,
+    "CHM": 251,
+    "BROWN": 269,
+    "MULTI / BLACK": 281,
+    "WOOD": 314
+  },
+  {
+    "code": "HD 8",
+    "DUL": 182,
+    "CHM": 183,
+    "BROWN": 196,
+    "MULTI / BLACK": 205,
+    "WOOD": 229
+  },
+  {
+    "code": "STRIP 4-3/4\"",
+    "DUL": 327,
+    "CHM": 329,
+    "BROWN": 352,
+    "MULTI / BLACK": 368,
+    "WOOD": 411
+  },
+  {
+    "code": "STRIP 6\"",
+    "DUL": 432,
+    "CHM": 434,
+    "BROWN": 464,
+    "MULTI / BLACK": 486,
+    "WOOD": 543
+  }
+]
